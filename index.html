@@ -5,14 +5,14 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>مقهى واحة الألعاب</title>
-        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="style.css">
     </head>
 
     <body>
         <header>
-            <span>مقهى واحة الألعاب</span>
+            <span class="logo">مقهى واحة الألعاب</span>
             <nav>
-                <a href="index.html">الرئيسية</a>
+                <a href="index.html" class="active" aria-current="page">الرئيسية</a>
                 <a href="about.html">من نحن</a>
                 <a href="contact.html">تواصل معنا</a>
             </nav>
@@ -23,15 +23,38 @@
                 <h1>إنترنت سريع وأجواء ألعاب</h1>
                 <p>أجهزة حديثة واتصال مستقر للطلاب واللاعبين.</p>
                 <h2>خدماتنا</h2>
-                <ul>
-                    <li>أجهزة ألعاب وحواسيب</li>
-                    <li>إنترنت سريع وطباعة</li>
-                    <li>مشروبات باردة وساخنة</li>
-                </ul>
+                <div class="cards">
+                    <article class="card">
+                        <img src="images.jpeg" alt="صالة الألعاب">
+                        <div class="card-body">
+                            <h3>أجهزة ألعاب وحواسيب</h3>
+                            <p>شاشات كبيرة وأجهزة حديثة للعب الفردي والجماعي.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="internet.svg" alt="حاسوب وطابعة">
+                        <div class="card-body">
+                            <h3>إنترنت سريع وطباعة</h3>
+                            <p>اتصال مستقر للدراسة، مع خدمة طباعة الملفات.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="drinks.svg" alt="مشروب ساخن ومشروب بارد">
+                        <div class="card-body">
+                            <h3>مشروبات باردة وساخنة</h3>
+                            <p>قهوة وشاي وعصائر تقدم لك وأنت في مكانك.</p>
+                        </div>
+                    </article>
+                </div>
             </section>
         </main>
         <footer>
             <p>© 2026 مقهى واحة الألعاب</p>
+        </footer>
+        <script src="js/script.js"></script>
+    </body>
+
+</html>
         </footer>
         <script src="js/script.js"></script>
     </body>
